@@ -1,0 +1,188 @@
+/* Escribe aquí el código CSS de la web */
+/* Aquí abajo tienes posibles secciones a las que dar estilo */
+
+/* Body */
+body {
+    background-image: url('imagenes/espacio.jpg');
+    /* Configurar body como contenedor flex para mantener footer abajo */
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    margin: 0;
+}
+
+/* Header */
+header {
+    background-color: white;
+    width: 100%;
+}
+
+/* Logo centrado en la cabecera */
+header img {
+    display: block;
+    margin: 0 auto;
+}
+
+/* Estilos del menú de navegación */
+header nav {
+    background-color: black;
+    border-bottom: 10px solid red;
+    text-align: center;
+}
+
+/* Enlaces del menú */
+header nav a {
+    font-family: Impact, sans-serif;
+    text-transform: uppercase;
+    color: white;
+    text-decoration: none;
+}
+
+/* Efecto hover: cambia a rojo al pasar el ratón por encima */
+header nav a:hover {
+    color: red;
+}
+
+/* Banner */
+.banner {
+    width: 90%;
+    background-color: black;
+    margin: 0 auto;
+}
+
+/* Categorias */
+.categorias {
+    width: 90%;
+    margin: 0 auto;
+    background-color: transparent;
+    border-bottom: none;
+    font-family: Arial, sans-serif;
+    font-size: 20px;
+    padding: 20px;
+}
+
+/* Título de categorías en blanco */
+.categorias h1 {
+    color: white;
+    font-family: Arial, sans-serif;
+    margin-bottom: 15px;
+}
+
+/* Lista de categorías sin estilo de lista */
+.categorias ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+/* Elementos de la lista de categorías */
+.categorias li {
+    background-color: black;
+    border-radius: 10px;
+    border-bottom: 5px solid red;
+    margin-bottom: 10px;
+    padding: 10px 20px;
+    transition: background-color 1s, border-bottom 1s;
+}
+
+/* Efecto hover en elementos de lista */
+.categorias li:hover {
+    background-color: red;
+    border-bottom: 5px solid black;
+}
+
+/* Enlaces de las categorías */
+.categorias a {
+    color: white;
+    text-decoration: none;
+}
+
+/* Efecto hover en los enlaces de categorías */
+.categorias a:hover {
+    text-decoration: underline dotted;
+}
+
+/* Main - ocupa el espacio disponible */
+main {
+    flex: 1;
+}
+
+/* Footer */
+footer {
+    background-color: #E3E3E3;
+    width: 100%;
+    text-align: center;
+    color: black;
+    font-family: Arial, sans-serif;
+    font-size: 20px;
+    border-top: 15px solid black;
+    padding: 20px 0;
+    /* Asegurar que el footer se quede abajo */
+    margin-top: auto;
+}
+
+/* Título del footer */
+footer h2 {
+    margin: 10px 0;
+}
+
+/* Imágenes de métodos de pago */
+footer img {
+    height: 40px;
+    margin: 0 10px;
+    width: auto;
+}
+
+/* Ofertas */
+.ofertas {
+    width: 90%;
+    margin: 0 auto;
+    background-color: black;
+    padding: 20px;
+}
+
+/* Título de ofertas en blanco */
+.ofertas h1 {
+    color: white;
+    font-family: Arial, sans-serif;
+}
+
+/* Tabla de productos en ofertas */
+.ofertas table {
+    background-color: black;
+    font-family: Arial, sans-serif;
+    font-size: 16px;
+    color: white;
+    width: 100%;
+    border-collapse: collapse;
+}
+
+/* Celdas de la tabla centradas */
+.ofertas table td {
+    text-align: center;
+    border: 5px solid white;
+    padding: 10px;
+    width: 20%;
+    border-radius: 10px;
+}
+
+/* Imágenes de productos */
+.ofertas table td img {
+    max-width: 100%;
+    height: auto;
+}
+
+/* Efecto hover: borde rojo al pasar por encima de una celda */
+.ofertas table td:hover {
+    border: 5px solid red;
+}
+
+/* Texto "Disponible" en verde */
+.disponible {
+    color: green;
+}
+
+/* Texto "No Disponible" en rojo */
+.no-disponible {
+    color: red;
+}
